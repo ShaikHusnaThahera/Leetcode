@@ -151,6 +151,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2747-count-zero-request-servers](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [3226-minimum-number-game](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3226-minimum-number-game) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3886-sum-of-sortable-integers](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Math
 |  |
@@ -229,6 +230,7 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## String
 |  |
@@ -264,6 +266,7 @@
 | [2942-find-words-containing-character](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/2942-find-words-containing-character) |
 | [3136-valid-word](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3136-valid-word) |
 | [3447-clear-digits](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3447-clear-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Number Theory
@@ -376,6 +379,7 @@
 | [1267-count-servers-that-communicate](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1987-substrings-of-size-three-with-distinct-characters](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/1987-substrings-of-size-three-with-distinct-characters) |
 | [2614-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/2614-maximum-count-of-positive-integer-and-negative-integer) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
@@ -394,6 +398,7 @@
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Counting Sort
 |  |
