@@ -102,6 +102,7 @@
 | [3665-twisted-mirror-path-count](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Two Pointers
 |  |
@@ -153,6 +154,7 @@
 | [2747-count-zero-request-servers](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/2747-count-zero-request-servers) |
 | [3226-minimum-number-game](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3226-minimum-number-game) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Math
 |  |
@@ -234,6 +236,7 @@
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -296,6 +299,7 @@
 | [2549-count-distinct-numbers-on-board](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/2549-count-distinct-numbers-on-board) |
 | [3226-minimum-number-game](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3226-minimum-number-game) |
 | [3447-clear-digits](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3447-clear-digits) |
+| [3842-toggle-light-bulbs](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/ShaikHusnaThahera/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
